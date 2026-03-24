@@ -1,0 +1,28 @@
+# Maven
+target/
+*.jar
+*.war
+*.zip
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.class
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+*.o
+*.so
+__pycache__/
+
+# Environment
+.env
+.env.local
+*.swp
+*.swo
+*~
